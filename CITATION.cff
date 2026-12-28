@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Se usar este material, cite como abaixo."
+title: "Folha de emergência da casa"
+abstract: "Modelo gratuito de folha de emergência para a casa, com cartilha, para imprimir em A4."
+type: dataset
+authors:
+  - family-names: "Rodrigues"
+    given-names: "Jhons"
+    website: "https://jhonsrodrigues.com"
+version: "1.0.0"
+date-released: "2026-12-27"
+license: CC-BY-NC-ND-4.0
+repository-code: "https://github.com/jhonsrodrigues/folha-de-emergencia-da-casa"
+keywords:
+  - emergência
+  - primeiros socorros
+  - telefones de emergência
+  - segurança em casa
+  - material para impressão
